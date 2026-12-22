@@ -1,4 +1,4 @@
-## ĐỒ ÁN WEBSITE BÁN THIẾT BỊ ĐIỆN TỬ (OPENCART)
+## ĐỒ ÁN XÂY DỰNG HỆ THỐNG BÁN THIẾT BỊ ĐIỆN TỬ (OPENCART)
 
 ### 1. Thông tin nhóm thực hiện
 * **Chế Hoài Bảo** – MSSV: C1240120
