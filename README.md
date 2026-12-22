@@ -13,7 +13,7 @@
 * **Mật khẩu:** `123456789`
 
 ### 3. Danh sách tệp đính kèm
-* `BaoCao_DoAn_Opencart.docx`: Báo cáo chi tiết đồ án.
+* `BaoCao_DoAn_Opencart_didongpropqlus.docx`: Báo cáo chi tiết đồ án.
 * `SoDo_UML_didongproplus.zip`: Sơ đồ (Use Case, Tuần tự, Lớp, ERD).
 * `Source_Opencart_didongproplus.zip`: Toàn bộ mã nguồn website OpenCart.
 * `Database_didongproplus.sql.zip`: Tệp cơ sở dữ liệu MySQL.
